@@ -1,24 +1,29 @@
-- details: 'Paper accepted! "Beyond EOS: Revealing the Internal Monologue of Language Models" by Aishwarya accepted at IJCNLP-AACL 2026 (Findings)'
+- details: 'Paper accepted! <a href="https://arxiv.org/abs/2611.15809">"Fine-Grained Generative Hallucination Detection and Correction for Aerial Image Captioning"</a> by Debolena accepted at ACCV 2026'
+  year: 2026
+  month: 12
+  day: 16
+
+- details: 'Paper accepted! <a href="https://aclanthology.org/2026.findings-aacl.180/">"Beyond EOS: Revealing the Internal Monologue of Language Models"</a> by Aishwarya accepted at AACL 2026 (Findings)'
+  year: 2026
+  month: 11
+  day: 16
+
+- details: 'Paper accepted! <a href="https://aclanthology.org/2026.emnlp-main.2133/">"Understanding & Isolating the Assistant State in Instruction-Tuned Models"</a> by Aishwarya accepted at EMNLP Main 2026'
   year: 2026
   month: 11
   day: 15
 
-- details: 'Paper accepted! "Understanding & Isolating the Assistant State in Instruction-Tuned Models" by Aishwarya accepted at EMNLP Main 2026'
+- details: 'Paper accepted! <a href="https://aclanthology.org/2026.findings-emnlp.1658/">"Lost in Localization: Benchmarking Intralingual Cultural Adaptation in Large Language Models"</a> by Soumedhik accepted at EMNLP Findings 2026'
   year: 2026
   month: 11
   day: 15
 
-- details: 'Paper accepted! "Lost in Localization: Benchmarking Intralingual Cultural Adaptation in Large Language Models" by Soumedhik accepted at EMNLP Findings 2026'
-  year: 2026
-  month: 11
-  day: 15
-
-- details: 'Paper accepted! "Diagnosing Evidence Utilization in Multimodal Document Question Answering" by Debolena at ACM SIGKDD 2026 (Research track).'
+- details: 'Paper accepted! <a href="https://dl.acm.org/doi/10.1145/3770855.3817956">"Diagnosing Evidence Utilization in Multimodal Document Question Answering"</a> by Debolena at ACM SIGKDD 2026 (Research track).'
   year: 2026
   month: 6
   day: 02
 
-- details: 'Paper accepted! "Multilingual Tokenization through the Lens of Indian Languages: Challenges and Insights" by Maharaj accepted at ACL 2026 (Findings). Research as a part of BharatGen Consortium.'
+- details: 'Paper accepted! <a href="https://aclanthology.org/2026.findings-acl.1632/">"Multilingual Tokenization through the Lens of Indian Languages: Challenges and Insights"</a> by Maharaj accepted at ACL 2026 (Findings). Research as a part of BharatGen Consortium.'
   year: 2026
   month: 4
   day: 13
